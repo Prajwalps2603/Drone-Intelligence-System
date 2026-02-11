@@ -1,0 +1,61 @@
+services:
+  # Backend API Service
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: drone-intel-backend
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - ENVIRONMENT=production
+    volumes:
+      # Persist ChromaDB data
+      - ./data/chromadb:/app/data/chromadb
+      # Persist uploaded documents
+      - ./data/uploaded_documents:/app/data/uploaded_documents
+      # Optional: Mount processed data
+      - ./data/processed:/app/data/processed
+    networks:
+      - drone-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/docs"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 180s
+
+  # Frontend Dashboard Service
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: drone-intel-frontend
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - drone-network
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+networks:
+  drone-network:
+    driver: bridge
+
+volumes:
+  chromadb-data:
+    driver: local
+  uploaded-documents:
+    driver: local

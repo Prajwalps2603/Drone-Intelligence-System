@@ -1,0 +1,31 @@
+scenario_id,business_name,industry,location,use_case,initial_investment_inr,monthly_revenue_inr,monthly_cost_inr,drone_model,start_date,months_operational,current_status,total_flights,success_rate_percent,customer_satisfaction
+BIZ001,AgroSky Solutions,Agriculture,Punjab,Crop Monitoring & Spraying,850000,420000,125000,Garuda Kisan Drone,2023-06-01,20,active,450,96.5,4.7
+BIZ002,MetroAerial Media,Entertainment,Mumbai Maharashtra,Wedding & Event Videography,320000,185000,52000,DJI Mavic 3 Pro,2023-08-15,18,active,280,98.2,4.9
+BIZ003,InfraInspect Drones,Infrastructure,Bangalore Karnataka,Building & Bridge Inspection,950000,380000,98000,DJI Matrice 300 RTK,2023-05-10,21,active,320,97.8,4.8
+BIZ004,SafeWatch Security,Security,Delhi NCR,Surveillance & Monitoring,1200000,520000,145000,ideaForge SWITCH UAV,2023-04-20,22,active,580,99.1,4.9
+BIZ005,MapPro Geospatial,Surveying,Hyderabad Telangana,Land Surveying & Mapping,680000,295000,78000,DJI Phantom 4 RTK,2023-07-05,19,active,410,97.3,4.6
+BIZ006,SkyCapture Studios,Photography,Chennai Tamil Nadu,Real Estate Photography,180000,142000,38000,DJI Air 3,2023-09-12,17,active,320,98.7,4.8
+BIZ007,GreenFields Agri,Agriculture,Karnataka,Pesticide Spraying,720000,365000,95000,DJI Agras T40,2023-06-25,20,active,380,95.8,4.5
+BIZ008,UrbanEye Surveillance,Security,Pune Maharashtra,City Surveillance,850000,395000,110000,DJI Matrice 300 RTK,2023-07-18,19,active,465,98.5,4.7
+BIZ009,SolarInspect India,Energy,Gujarat,Solar Panel Inspection,520000,248000,62000,DJI Mavic 3 Pro,2023-08-30,18,active,295,96.9,4.6
+BIZ010,QuickDeliver Logistics,Delivery,Gurgaon Haryana,Last-Mile Delivery (Pilot),1500000,280000,185000,Custom Delivery Drone,2024-01-10,7,pilot,125,92.0,4.2
+BIZ011,CropCare Drones,Agriculture,Maharashtra,Crop Health Monitoring,580000,312000,82000,DJI Mavic 3 Pro,2023-09-08,17,active,380,97.5,4.7
+BIZ012,FilmFly Productions,Entertainment,Mumbai Maharashtra,Commercial & Film Production,450000,520000,95000,DJI Inspire 3,2023-05-22,21,active,185,99.3,5.0
+BIZ013,PowerGrid Inspect,Utilities,Tamil Nadu,Power Line Inspection,780000,325000,88000,DJI Matrice 300 RTK,2023-06-14,20,active,340,98.2,4.8
+BIZ014,Heritage Aerial Docs,Documentation,Rajasthan,Heritage Site Documentation,280000,95000,32000,DJI Air 3,2023-10-05,16,active,145,97.9,4.6
+BIZ015,DisasterResponse India,Emergency Services,Nationwide,Disaster Assessment,1800000,0,220000,ideaForge SWITCH UAV,2023-11-20,15,ngo,89,100.0,5.0
+BIZ016,MineSafe Drones,Mining,Jharkhand,Mine Site Inspection,920000,385000,105000,DJI Matrice 300 RTK,2023-07-30,19,active,278,96.8,4.5
+BIZ017,CoastalWatch Services,Maritime,Kerala,Coastal Surveillance,1100000,425000,125000,ideaForge SWITCH UAV,2023-06-08,20,active,410,98.7,4.9
+BIZ018,TrafficEye Systems,Smart City,Bangalore Karnataka,Traffic Monitoring,650000,295000,85000,DJI Mavic 3 Pro,2023-08-22,18,active,520,97.2,4.4
+BIZ019,ForestGuard Drones,Environment,Uttarakhand,Wildlife & Forest Monitoring,890000,180000,95000,DJI Matrice 300 RTK,2023-09-15,17,active,210,98.5,4.7
+BIZ020,ConstructMonitor Pro,Construction,NCR Delhi,Construction Site Monitoring,580000,325000,72000,DJI Phantom 4 RTK,2023-07-12,19,active,385,97.8,4.6
+BIZ021,PrecisionFarm Tech,Agriculture,Haryana,Precision Agriculture,950000,495000,135000,Multi-Drone Setup,2023-05-28,21,active,625,96.2,4.8
+BIZ022,RoofInspect Services,Real Estate,Mumbai Maharashtra,Roof & Facade Inspection,420000,215000,55000,DJI Mavic 3 Pro,2023-09-25,17,active,295,98.3,4.7
+BIZ023,EventSky Media,Entertainment,Hyderabad Telangana,Event Coverage & Broadcasting,380000,285000,68000,DJI Air 3,2023-08-08,18,active,240,99.1,4.9
+BIZ024,RailTrack Inspect,Railways,Indian Railways,Railway Track Inspection,1200000,485000,142000,ideaForge SWITCH UAV,2023-06-30,20,active,380,99.5,4.9
+BIZ025,WindFarm Drones,Renewable Energy,Tamil Nadu,Wind Turbine Inspection,680000,298000,78000,DJI Matrice 300 RTK,2023-08-15,18,active,285,97.5,4.6
+BIZ026,PropertyView 360,Real Estate,Pune Maharashtra,Property Virtual Tours,250000,168000,42000,DJI Mini 3 Pro,2023-10-12,16,active,420,98.8,4.8
+BIZ027,CropScout Analytics,Agriculture,Punjab,Crop Analytics & AI,1100000,425000,148000,Custom AI Drone,2023-07-22,19,active,340,95.9,4.7
+BIZ028,BridgeTech Inspect,Infrastructure,Karnataka,Bridge & Flyover Inspection,820000,365000,95000,DJI Matrice 300 RTK,2023-08-28,18,active,255,98.0,4.7
+BIZ029,SkySecure Patrol,Security,Gujarat,Industrial Security Patrol,950000,425000,115000,ideaForge SWITCH UAV,2023-06-18,20,active,490,98.9,4.8
+BIZ030,DocumentAerial India,Documentation,West Bengal,Aerial Documentation Services,320000,142000,48000,DJI Air 3,2023-09-30,17,active,285,97.5,4.5

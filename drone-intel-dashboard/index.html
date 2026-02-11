@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drone Intelligence System Dashboard</title>
+    <meta name="description" content="A modern glassmorphic React dashboard for India's comprehensive drone intelligence system." />
+    <link rel="icon" href="./public/favicon.ico" />
+    <style>
+      :root {
+        --bg-start: #0b1226;
+        --bg-end: #1a1340;
+        --primary-start: #3b82f6; /* blue */
+        --primary-end: #8b5cf6;   /* purple */
+        --glass-bg: rgba(30, 41, 59, 0.4);
+        --glass-nav: rgba(15, 23, 42, 0.7);
+        --glass-dd: rgba(15, 23, 42, 0.95);
+        --text-main: #e5e7eb; /* gray-200 */
+        --text-dim: #9ca3af;  /* gray-400 */
+        --accent: #22d3ee;
+      }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        color: var(--text-main);
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+        background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+        overflow: hidden;
+      }
+      /* Ambient gradient backdrop */
+      .ambient-bg {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+      }
+      .ambient-bg::before,
+      .ambient-bg::after {
+        content: "";
+        position: absolute;
+        filter: blur(120px);
+        opacity: 0.35;
+      }
+      .ambient-bg::before {
+        width: 45vmax; height: 45vmax;
+        left: -10vmax; top: -10vmax;
+        background: radial-gradient(circle at 30% 30%, var(--primary-start), transparent 60%);
+      }
+      .ambient-bg::after {
+        width: 50vmax; height: 50vmax;
+        right: -12vmax; bottom: -12vmax;
+        background: radial-gradient(circle at 70% 70%, var(--primary-end), transparent 60%);
+      }
+      /* Glass basics */
+      .glass-card {
+        background: var(--glass-bg);
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(255,255,255,0.08);
+        border-radius: 16px;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+      }
+      .glass-nav {
+        background: var(--glass-nav);
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(255,255,255,0.08);
+      }
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+      /* Navbar */
+      .navbar {
+        position: fixed; top: 0; left: 0; right: 0;
+        display: flex; align-items: center; justify-content: space-between;
+        padding: 10px 16px;
+        z-index: 50;
+      }
+      .brand {
+        display: flex; align-items: center; gap: 12px;
+      }
+      .brand-logo {
+        width: 32px; height: 32px; border-radius: 8px;
+        background: linear-gradient(135deg, var(--primary-start), var(--primary-end));
+        box-shadow: 0 6px 20px rgba(59,130,246,0.35);
+      }
+      .brand-name { font-weight: 700; letter-spacing: 0.2px; }
+      .nav-items {
+        display: flex; gap: 8px; flex-wrap: wrap;
+      }
+      .nav-btn {
+        display: inline-flex; align-items: center; gap: 8px;
+        color: var(--text-dim);
+        border: 1px solid transparent;
+        padding: 8px 12px; border-radius: 12px;
+        transition: 160ms ease-in-out;
+        cursor: pointer;
+      }
+      .nav-btn:hover { color: var(--text-main); transform: translateY(-1px); }
+      .nav-btn.active {
+        color: #fff;
+        border-color: rgba(255,255,255,0.1);
+        background: linear-gradient(135deg, rgba(59,130,246,0.18), rgba(139,92,246,0.18));
+        box-shadow: 0 0 0 2px rgba(255,255,255,0.05), 0 10px 25px rgba(0,0,0,0.25);
+        animation: flash 1.2s ease-in-out;
+      }
+      @keyframes flash {
+        0% { box-shadow: 0 0 0 0 rgba(34,211,238,0.0); }
+        50% { box-shadow: 0 0 0 6px rgba(34,211,238,0.15); }
+        100%{ box-shadow: 0 0 0 0 rgba(34,211,238,0.0); }
+      }
+      /* Profile dropdown */
+      .profile { position: relative; }
+      .avatar {
+        width: 36px; height: 36px; border-radius: 50%;
+        background: linear-gradient(135deg, var(--primary-start), var(--primary-end));
+        border: 1px solid rgba(255,255,255,0.15);
+        cursor: pointer;
+      }
+      .dropdown {
+        position: absolute; right: 0; top: 48px; min-width: 240px;
+        padding: 12px; border-radius: 14px; display: none;
+      }
+      .dropdown.open { display: block; }
+      .dropdown-item { padding: 8px 10px; border-radius: 8px; color: var(--text-dim); }
+      .dropdown-item:hover { background: rgba(255,255,255,0.06); color: #fff; }
+      /* Layout */
+      .main {
+        margin-top: 80px;
+        height: calc(100vh - 80px);
+        overflow-y: auto;
+        padding-bottom: 24px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      @media (min-width: 768px) {
+        .grid { grid-template-columns: repeat(2, 1fr); }
+      }
+      @media (min-width: 1024px) {
+        .grid { grid-template-columns: repeat(3, 1fr); }
+      }
+      .section {
+        padding: 16px;
+      }
+      .section h2 { margin: 0 0 8px; }
+      .muted { color: var(--text-dim); font-size: 0.9rem; }
+      .input, .select {
+        width: 100%; padding: 10px 12px; color: #fff;
+        background: rgba(30,41,59,0.5);
+        border: 1px solid rgba(255,255,255,0.1);
+        border-radius: 10px; outline: none;
+      }
+      .button {
+        padding: 10px 12px; border-radius: 10px; cursor: pointer;
+        color: #fff; border: 1px solid rgba(255,255,255,0.12);
+        background: linear-gradient(135deg, var(--primary-start), var(--primary-end));
+      }
+      .row { display: flex; gap: 10px; align-items: center; }
+      .row > * { flex: 1; }
+      .chip {
+        display: inline-flex; align-items: center; gap: 6px;
+        padding: 6px 10px; border-radius: 999px; font-size: 12px;
+        background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.09);
+      }
+      .stat {
+        display: flex; align-items: center; justify-content: space-between;
+        padding: 10px 12px; border-radius: 10px; background: rgba(255,255,255,0.05);
+      }
+      .messages { display: flex; flex-direction: column; gap: 10px; }
+      .bubble { padding: 10px 12px; border-radius: 12px; max-width: 70%; }
+      .bubble.user {
+        margin-left: auto; background: linear-gradient(135deg, rgba(59,130,246,0.2), rgba(139,92,246,0.2));
+      }
+      .bubble.ai { background: rgba(255,255,255,0.08); }
+    </style>
+    
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </head>
+  <body>
+    <div class="ambient-bg"></div>
+    <div id="root"></div>
+    
+    <script type="text/babel" src="./DroneIntelligenceDashboard.jsx"></script>
+    
+    <script type="text/babel">
+      const root = ReactDOM.createRoot(document.getElementById('root'));
+      root.render(React.createElement(DroneIntelligenceDashboard));
+    </script>
+  </body>
+</html>

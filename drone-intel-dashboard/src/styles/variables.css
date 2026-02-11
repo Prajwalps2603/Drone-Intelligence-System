@@ -1,0 +1,89 @@
+:root {
+  
+  --bg-primary: #0a0e1a;
+  --bg-secondary: #141829;
+  --bg-gradient-start: #0b1226;
+  --bg-gradient-end: #1a1340;
+  
+  
+  --glass-bg: rgba(30, 41, 59, 0.4);
+  --glass-bg-light: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-nav: rgba(15, 23, 42, 0.7);
+  --glass-dropdown: rgba(15, 23, 42, 0.95);
+  
+  
+  --primary-blue: #3b82f6;
+  --primary-purple: #8b5cf6;
+  --accent-cyan: #22d3ee;
+  --accent-teal: #14b8a6;
+  
+  
+  --text-primary: #ffffff;
+  --text-secondary: #e5e7eb;
+  --text-muted: #9ca3af;
+  --text-dim: #6b7280;
+  
+  
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.15);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.25);
+  --shadow-xl: 0 12px 40px rgba(0, 0, 0, 0.35);
+  --shadow-glow: 0 0 20px rgba(59, 130, 246, 0.3);
+  
+  
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  
+  
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+  
+  
+  --transition-fast: 150ms ease-in-out;
+  --transition-base: 250ms ease-in-out;
+  --transition-slow: 350ms ease-in-out;
+  
+  
+  --accent-green: #22c55e;
+  --accent-red: #ef4444;
+  --accent-yellow: #eab308;
+  --accent-orange: #f59e0b;
+  --secondary-cyan: #06b6d4;
+  --secondary-indigo: #6366f1;
+}
+
+
+[data-theme="light"] {
+  
+  --bg-primary: #f8fafc;
+  --bg-secondary: #f1f5f9;
+  --bg-gradient-start: #ffffff;
+  --bg-gradient-end: #f0f4f8;
+  
+  
+  --glass-bg: rgba(255, 255, 255, 0.8);
+  --glass-bg-light: rgba(0, 0, 0, 0.05);
+  --glass-border: rgba(0, 0, 0, 0.26);
+  --glass-nav: rgba(255, 255, 255, 0.9);
+  --glass-dropdown: rgba(255, 255, 255, 0.98);
+  
+  
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --text-dim: #94a3b8;
+  
+  
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.12);
+  --shadow-xl: 0 12px 40px rgba(0, 0, 0, 0.15);
+  --shadow-glow: 0 0 20px rgba(59, 130, 246, 0.2);
+}

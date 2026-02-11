@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "drone-intelligence": {
+      "command": "python",
+      "args": [
+        "C:/Users/prajw/OneDrive/Desktop/New folder (2)/drone-intelligence-system/mcp_server/server.py"
+      ],
+      "env": {}
+    }
+  }
+}

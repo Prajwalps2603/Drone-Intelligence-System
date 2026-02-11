@@ -1,0 +1,41 @@
+use_case,drone_model,initial_investment_inr,monthly_revenue_inr,monthly_operational_cost_inr,monthly_profit_inr,yearly_profit_inr,roi_percentage,break_even_months,payback_period_years,market_demand,regulatory_compliance,skill_requirement,business_viability
+Agriculture - Crop Spraying,Garuda Kisan Drone,850000,420000,125000,295000,3540000,416.47,3,0.2,Very High,Required,Medium,Excellent
+Agriculture - Crop Monitoring,DJI Mavic 3 Pro,580000,312000,82000,230000,2760000,475.86,3,0.2,High,Required,Medium,Excellent
+Videography - Weddings,DJI Mavic 3 Pro,320000,185000,52000,133000,1596000,498.75,3,0.2,High,Basic,Low,Excellent
+Videography - Commercial,DJI Inspire 3,450000,520000,95000,425000,5100000,1133.33,2,0.1,Very High,Basic,High,Excellent
+Photography - Real Estate,DJI Air 3,180000,142000,38000,104000,1248000,693.33,2,0.1,High,Basic,Low,Excellent
+Photography - Events,DJI Mini 3 Pro,120000,95000,28000,67000,804000,670.00,2,0.1,Medium,Basic,Low,Good
+Surveillance - City Monitoring,DJI Matrice 300 RTK,850000,395000,110000,285000,3420000,402.35,3,0.2,High,Required,High,Excellent
+Surveillance - Industrial,ideaForge SWITCH UAV,1200000,520000,145000,375000,4500000,375.00,4,0.3,High,Required,High,Excellent
+Mapping - Land Surveying,DJI Phantom 4 RTK,680000,295000,78000,217000,2604000,383.24,4,0.3,High,Required,High,Excellent
+Mapping - Construction Sites,DJI Phantom 4 RTK,680000,325000,72000,253000,3036000,446.47,3,0.2,Very High,Required,High,Excellent
+Inspection - Buildings,DJI Matrice 300 RTK,950000,380000,98000,282000,3384000,356.21,4,0.3,High,Required,High,Good
+Inspection - Bridges,DJI Matrice 300 RTK,950000,365000,95000,270000,3240000,341.05,4,0.3,Medium,Required,High,Good
+Inspection - Power Lines,DJI Matrice 300 RTK,780000,325000,88000,237000,2844000,364.62,4,0.3,High,Required,High,Excellent
+Inspection - Solar Panels,DJI Mavic 3 Pro,520000,248000,62000,186000,2232000,429.23,3,0.2,Very High,Required,Medium,Excellent
+Inspection - Wind Turbines,DJI Matrice 300 RTK,680000,298000,78000,220000,2640000,388.24,4,0.3,High,Required,High,Excellent
+Inspection - Railways,ideaForge SWITCH UAV,1200000,485000,142000,343000,4116000,343.00,4,0.3,Medium,Required,High,Good
+Inspection - Mines,DJI Matrice 300 RTK,920000,385000,105000,280000,3360000,365.22,4,0.3,Medium,Required,High,Good
+Delivery - Last Mile (Pilot),Custom Delivery Drone,1500000,280000,185000,95000,1140000,76.00,16,1.3,Low,Experimental,High,Risky
+Delivery - Medical Supplies,Custom Delivery Drone,1800000,420000,205000,215000,2580000,143.33,9,0.7,Medium,Experimental,High,Moderate
+Documentation - Heritage Sites,DJI Air 3,280000,95000,32000,63000,756000,270.00,5,0.4,Low,Basic,Low,Moderate
+Documentation - Aerial Survey,DJI Mavic 3 Pro,420000,215000,55000,160000,1920000,457.14,3,0.2,Medium,Required,Medium,Good
+Emergency - Disaster Response,ideaForge SWITCH UAV,1800000,0,220000,-220000,-2640000,-146.67,∞,Never,N/A,Required,High,NGO/Govt
+Emergency - Search & Rescue,DJI Matrice 300 RTK,1200000,0,165000,-165000,-1980000,-165.00,∞,Never,N/A,Required,High,NGO/Govt
+Environment - Wildlife Monitoring,DJI Matrice 300 RTK,890000,180000,95000,85000,1020000,114.61,11,0.9,Low,Required,High,Moderate
+Environment - Forest Survey,DJI Matrice 300 RTK,890000,195000,98000,97000,1164000,130.79,10,0.8,Low,Required,High,Moderate
+Smart City - Traffic Monitoring,DJI Mavic 3 Pro,650000,295000,85000,210000,2520000,387.69,4,0.3,High,Required,Medium,Excellent
+Media - Film Production,DJI Inspire 3,450000,520000,95000,425000,5100000,1133.33,2,0.1,High,Basic,High,Excellent
+Media - News Coverage,DJI Mavic 3 Pro,320000,185000,52000,133000,1596000,498.75,3,0.2,Medium,Basic,Medium,Good
+Maritime - Coastal Patrol,ideaForge SWITCH UAV,1100000,425000,125000,300000,3600000,327.27,4,0.3,Medium,Required,High,Good
+Maritime - Ship Inspection,DJI Matrice 300 RTK,850000,365000,98000,267000,3204000,376.94,4,0.3,Medium,Required,High,Good
+Retail - Inventory Management,Custom Indoor Drone,980000,285000,92000,193000,2316000,236.33,6,0.5,Low,Basic,High,Moderate
+Logistics - Warehouse Inspection,DJI Mavic 3 Pro,420000,168000,48000,120000,1440000,342.86,4,0.3,Medium,Basic,Medium,Good
+Security - Event Security,DJI Air 3,380000,285000,68000,217000,2604000,685.26,2,0.1,High,Basic,Medium,Excellent
+Security - Perimeter Patrol,ideaForge SWITCH UAV,950000,425000,115000,310000,3720000,391.58,4,0.3,High,Required,High,Excellent
+Agriculture - Precision Farming,Multi-Drone Setup,1100000,495000,135000,360000,4320000,392.73,4,0.3,Very High,Required,High,Excellent
+Research - Academic Study,DJI Mavic 3 Pro,380000,85000,38000,47000,564000,148.42,9,0.7,Low,Basic,Medium,Academic
+Tourism - Aerial Tours,DJI Air 3,280000,142000,42000,100000,1200000,428.57,3,0.2,Medium,Basic,Low,Good
+Tourism - Virtual Reality Content,DJI Mavic 3 Pro,520000,195000,58000,137000,1644000,316.15,4,0.3,Low,Basic,Medium,Moderate
+Hobby - Training & Education,DJI Mini 3 Pro,150000,125000,32000,93000,1116000,744.00,2,0.1,High,Basic,Low,Excellent
+Commercial - Advertising Shoots,DJI Mavic 3 Pro,380000,295000,68000,227000,2724000,716.84,2,0.1,High,Basic,Medium,Excellent

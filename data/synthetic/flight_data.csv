@@ -1,0 +1,51 @@
+flight_id,drone_model,date,location,duration_minutes,distance_km,battery_used_percent,payload_weight_kg,weather_condition,max_altitude_m,average_speed_kmh,mission_type,pilot_name,success_status
+FLT001,DJI Mini 3 Pro,2024-01-15,Mumbai Maharashtra,28,8.5,85,0.15,calm,95,18.2,photography,Rajesh Kumar,completed
+FLT002,DJI Air 3,2024-01-15,Bangalore Karnataka,42,12.3,92,0.5,windy,110,17.6,videography,Priya Singh,completed
+FLT003,DJI Mavic 3 Pro,2024-01-16,Delhi NCR,38,14.2,89,0.7,calm,105,22.4,mapping,Amit Patel,completed
+FLT004,Garuda Kisan Drone,2024-01-16,Punjab,15,4.2,78,12,calm,45,16.8,agriculture,Harpreet Singh,completed
+FLT005,DJI Mini 3 Pro,2024-01-17,Chennai Tamil Nadu,31,9.8,91,0.2,cloudy,88,18.9,inspection,Lakshmi Iyer,completed
+FLT006,ideaForge SWITCH UAV,2024-01-17,Hyderabad Telangana,55,13.5,93,1.2,calm,120,14.7,surveillance,Vikram Reddy,completed
+FLT007,DJI Air 3,2024-01-18,Pune Maharashtra,44,11.8,96,0.6,windy,102,16.1,videography,Sneha Deshmukh,completed
+FLT008,DJI Phantom 4 RTK,2024-01-18,Ahmedabad Gujarat,27,6.5,88,1.1,calm,85,14.4,mapping,Karan Shah,completed
+FLT009,DJI Mavic 3 Pro,2024-01-19,Kolkata West Bengal,40,15.1,94,0.8,cloudy,98,22.7,inspection,Sourav Ghosh,completed
+FLT010,DJI Agras T40,2024-01-19,Haryana,12,3.8,72,35,calm,38,19.0,agriculture,Ramesh Yadav,completed
+FLT011,DJI Mini 3 Pro,2024-01-20,Jaipur Rajasthan,29,8.9,87,0.18,calm,92,18.4,photography,Anita Sharma,completed
+FLT012,DJI Matrice 300 RTK,2024-01-20,Mumbai Maharashtra,52,14.8,95,2.3,windy,115,17.1,surveillance,Sanjay Mehta,completed
+FLT013,DJI Air 3,2024-01-21,Bangalore Karnataka,45,12.7,94,0.55,calm,108,16.9,mapping,Deepak Rao,completed
+FLT014,Garuda Kisan Drone,2024-01-21,Maharashtra,16,4.5,81,14,cloudy,42,16.9,agriculture,Suresh Patil,completed
+FLT015,DJI Mini 3 Pro,2024-01-22,Surat Gujarat,30,9.2,89,0.22,calm,90,18.4,videography,Ravi Joshi,completed
+FLT016,ideaForge SWITCH UAV,2024-01-22,Chennai Tamil Nadu,58,14.2,96,1.4,windy,118,14.7,inspection,Arjun Krishnan,completed
+FLT017,DJI Mavic 3 Pro,2024-01-23,Delhi NCR,41,15.8,92,0.75,calm,103,23.1,mapping,Neha Gupta,completed
+FLT018,DJI Phantom 4 RTK,2024-01-23,Lucknow Uttar Pradesh,28,6.8,90,1.2,cloudy,87,14.6,surveying,Arun Mishra,completed
+FLT019,DJI Air 3,2024-01-24,Hyderabad Telangana,43,12.1,93,0.58,calm,106,16.9,videography,Kavya Reddy,completed
+FLT020,DJI Agras T40,2024-01-24,Punjab,13,4.1,75,38,calm,40,18.9,agriculture,Gurpreet Kaur,completed
+FLT021,DJI Mini 3 Pro,2024-01-25,Kochi Kerala,32,10.1,92,0.24,windy,85,18.9,photography,Thomas George,completed
+FLT022,DJI Matrice 300 RTK,2024-01-25,Pune Maharashtra,54,15.2,97,2.5,calm,120,16.9,surveillance,Rahul Kulkarni,completed
+FLT023,DJI Mavic 3 Pro,2024-01-26,Bangalore Karnataka,39,14.5,90,0.72,cloudy,100,22.3,inspection,Preethi Nair,completed
+FLT024,Garuda Kisan Drone,2024-01-26,Karnataka,17,4.8,83,15,calm,44,16.9,agriculture,Krishna Gowda,completed
+FLT025,DJI Air 3,2024-01-27,Mumbai Maharashtra,46,13.2,95,0.62,windy,110,17.2,mapping,Sachin Pawar,completed
+FLT026,ideaForge SWITCH UAV,2024-01-27,Delhi NCR,56,13.8,94,1.3,calm,116,14.8,surveillance,Manisha Verma,completed
+FLT027,DJI Mini 3 Pro,2024-01-28,Chandigarh Punjab,31,9.5,90,0.21,calm,93,18.4,videography,Simran Dhillon,failed_battery
+FLT028,DJI Phantom 4 RTK,2024-01-28,Indore Madhya Pradesh,29,7.2,92,1.3,cloudy,89,14.9,mapping,Vivek Tiwari,completed
+FLT029,DJI Mavic 3 Pro,2024-01-29,Chennai Tamil Nadu,42,16.2,93,0.8,calm,105,23.1,inspection,Meera Subramanian,completed
+FLT030,DJI Agras T40,2024-01-29,Uttar Pradesh,14,4.3,77,36,windy,39,18.4,agriculture,Rajendra Singh,completed
+FLT031,DJI Air 3,2024-01-30,Hyderabad Telangana,44,12.5,94,0.59,calm,107,17.0,videography,Srinivas Rao,completed
+FLT032,DJI Mini 3 Pro,2024-01-30,Jaipur Rajasthan,29,8.7,88,0.19,cloudy,91,18.0,photography,Pooja Rathore,completed
+FLT033,DJI Matrice 300 RTK,2024-01-31,Mumbai Maharashtra,53,15.0,96,2.4,calm,118,17.0,surveillance,Aditya Joshi,completed
+FLT034,Garuda Kisan Drone,2024-01-31,Gujarat,16,4.6,80,13.5,calm,43,17.3,agriculture,Jagdish Patel,completed
+FLT035,ideaForge SWITCH UAV,2024-02-01,Bangalore Karnataka,57,14.0,95,1.35,windy,117,14.7,inspection,Raghav Shetty,completed
+FLT036,DJI Mavic 3 Pro,2024-02-01,Delhi NCR,40,15.5,91,0.76,calm,104,23.3,mapping,Anjali Saxena,completed
+FLT037,DJI Air 3,2024-02-02,Pune Maharashtra,45,12.9,95,0.61,cloudy,109,17.2,videography,Nikhil Jain,completed
+FLT038,DJI Phantom 4 RTK,2024-02-02,Bhopal Madhya Pradesh,28,6.9,89,1.25,calm,86,14.8,surveying,Shekhar Dubey,completed
+FLT039,DJI Mini 3 Pro,2024-02-03,Kochi Kerala,33,10.3,93,0.23,windy,87,18.8,photography,Naveen Kumar,completed
+FLT040,DJI Agras T40,2024-02-03,Haryana,13,4.0,74,37,calm,41,19.5,agriculture,Mahendra Singh,completed
+FLT041,DJI Mavic 3 Pro,2024-02-04,Chennai Tamil Nadu,41,15.9,92,0.79,calm,102,23.3,inspection,Divya Ramesh,completed
+FLT042,ideaForge SWITCH UAV,2024-02-04,Hyderabad Telangana,59,14.5,97,1.42,cloudy,119,14.8,surveillance,Karthik Reddy,completed
+FLT043,DJI Air 3,2024-02-05,Mumbai Maharashtra,43,12.4,93,0.57,calm,105,17.3,mapping,Varun Shah,completed
+FLT044,DJI Mini 3 Pro,2024-02-05,Ahmedabad Gujarat,30,9.4,89,0.20,windy,92,18.8,videography,Ritika Mehta,completed
+FLT045,Garuda Kisan Drone,2024-02-06,Maharashtra,15,4.4,79,14.2,calm,43,17.6,agriculture,Santosh Jadhav,completed
+FLT046,DJI Matrice 300 RTK,2024-02-06,Bangalore Karnataka,51,14.6,94,2.2,calm,116,17.2,surveillance,Prashanth Kumar,completed
+FLT047,DJI Mavic 3 Pro,2024-02-07,Delhi NCR,39,14.8,90,0.73,cloudy,101,22.8,inspection,Rohit Kapoor,completed
+FLT048,DJI Phantom 4 RTK,2024-02-07,Jaipur Rajasthan,27,6.7,88,1.15,calm,84,14.9,mapping,Gaurav Sharma,completed
+FLT049,DJI Air 3,2024-02-08,Pune Maharashtra,44,12.6,94,0.60,windy,108,17.2,videography,Swati Desai,completed
+FLT050,DJI Mini 3 Pro,2024-02-08,Kolkata West Bengal,32,9.9,91,0.23,calm,94,18.6,photography,Subhash Bose,completed

@@ -1,0 +1,88 @@
+DGCA DRONE RULES 2021 - COMPREHENSIVE GUIDE
+
+Overview:
+The Drone Rules 2021 were notified by the Ministry of Civil Aviation on 25th August 2021, replacing the Unmanned Aircraft System (UAS) Rules, 2021. These rules provide a comprehensive regulatory framework for civilian drones in India.
+
+Drone Classification by Weight:
+1. Nano: Less than or equal to 250 grams
+2. Micro: From 250 grams to 2 kg
+3. Small: From 2 kg to 25 kg
+4. Medium: From 25 kg to 150 kg
+5. Large: Greater than 150 kg
+
+Registration Requirements:
+- All drones except Nano drones used for research and development require registration
+- Registration must be done through the Digital Sky Platform (https://digitalsky.dgca.gov.in)
+- Each drone is issued a Unique Identification Number (UIN)
+- Drones manufactured in India must obtain a Type Certificate from DGCA
+- For imported drones, an acceptance of existing type certificate is required
+
+Drone Pilot Licensing:
+- Nano drones: No pilot license required
+- Micro drones for non-commercial use: No pilot license required
+- All other categories: Remote Pilot License required from DGCA
+- License categories: Basic (Micro and Nano), Advance (Small and Medium)
+- Training required from DGCA-approved Remote Pilot Training Organizations (RPTO)
+
+Airspace Restrictions:
+- Green Zone: Up to 400 feet (120 meters) in un-controlled airspace - No permission required
+- Yellow Zone: Controlled airspace around airports, military installations - Permission required
+- Red Zone: Areas where drone operations are prohibited - No drone flights allowed
+
+No-Fly Zones:
+- Within 50 km of international borders
+- Within 5 km of airports
+- Near military installations
+- Above ecologically sensitive zones
+- During national security events
+- Vijay Chowk in Delhi (no-drone zone)
+
+Operational Guidelines:
+- Maximum altitude: 400 feet (120 meters) AGL for general operations
+- Maximum altitude: 200 feet (60 meters) AGL in controlled airspace with permission
+- Visual Line of Sight (VLOS) operations are allowed by default
+- Beyond Visual Line of Sight (BVLOS) requires special permission
+- No night flying without special permission from DGCA
+- Minimum age for remote pilot: 18 years
+- Drone must carry third-party insurance
+
+Digital Sky Platform:
+- Single-window online system for registration, licensing, and permissions
+- Real-time airspace advisory through mobile app
+- Flight logs must be uploaded after operations
+- Automated permission for Green Zone operations
+- Permission required within 24 hours for Yellow Zone operations
+
+Insurance Requirements:
+- Third-party insurance mandatory for all drones except Nano
+- Insurance coverage must match drone category and operation type
+- Insurance certificate must be carried during operations
+
+Import and Manufacturing:
+- Import clearance required from DGCA
+- Only DGCA-approved components can be used
+- Quality standards compliance mandatory
+- Type certification required for commercial drones
+
+Penalties for Violations:
+- Flying without registration: Up to Rs. 1 lakh fine
+- Flying in No-Fly Zone: Up to Rs. 1 lakh fine and/or imprisonment up to 1 year
+- Operating without license: Up to Rs. 50,000 fine
+- Not maintaining insurance: Up to Rs. 10,000 fine
+
+Recent Updates (2023):
+- Simplified registration process
+- Reduced permit timelines from 30 days to instant for Green Zone
+- PLI scheme announced for drone manufacturing
+- Drone Shakti initiative for startups
+- Allow delivery drones for medicine and food
+
+Common Use Cases Permitted:
+- Agricultural spraying and monitoring
+- Survey and mapping
+- Photography and videography (with permission)
+- Infrastructure inspection
+- Emergency response and disaster management
+- Educational and research purposes
+- Law enforcement support
+- Delivery services (with special permission)

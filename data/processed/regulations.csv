@@ -1,0 +1,4 @@
+rule,description,penalty
+Drone Registration,All drones must be registered with DGCA,50000
+No Fly Zone,Flights near airports and defense areas are prohibited,100000
+Pilot License,Commercial pilots must have certification,25000
